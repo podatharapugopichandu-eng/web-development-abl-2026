@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Hotel Reservation</title>
+<style>
+body {
+  font-family: Arial;
+  background: #eaf5f0;
+  text-align: center;
+}
+h1 { background: #064e3b; color: white; padding: 20px; }
+.room {
+  background: white;
+  margin: 15px auto;
+  padding: 15px;
+  width: 80%;
+  border-radius: 10px;
+}
+img { width: 200px; height: 120px; }
+input, select, button {
+  padding: 10px;
+  margin: 8px;
+}
+button { background: #064e3b; color: white; }
+</style>
+</head>
+<body>
+
+<h1>NRIU Hotel ROMMS </h1>
+<h2>university Rooms</h2>
+
+<div class="room">
+<img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=400"
+alt="Standard Room">
+<h3>Standard Room</h3>
+<p>Free Wi-Fi,,AC,,₹2000/night</p>
+</div>
+
+<div class="room">
+<img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=400"
+alt="Deluxe Room">
+<h3>Deluxe Room</h3>
+<p>Luxury,,AC,,₹3500/night</p>
+</div>
+
+<h2>Book Your Room</h2>
+
+<form onsubmit="alert('Reservation Submitted!');
+return false;">
+<input type="text" placeholder="Your Name" required><br>
+<input type="email" placeholder="Email" required><br>
+<label>Check-in:</label>
+<input type="date" required><br>
+<label>Check-out:</label>
+<input type="date" required><br>
+
+<select required>
+<option value="">Select Room</option>
+<option>Standard Room</option>
+<option>Deluxe Room</option>
+</select><br>
+
+<button type="submit">Book Now</button>
+</form>
+
+</body>
+</html>
